@@ -44,6 +44,11 @@ voice service. That choice is made by the browser, not by this extension.
 source page URL) are stored with `chrome.storage.sync`. The list is capped at
 200 cards.
 
+**Rating prompt state** (on how many days the extension was used, and whether
+you followed or closed the "rate the extension" prompt) is stored with
+`chrome.storage.sync`, only to decide when to show that prompt and to stop
+showing it. It is never sent anywhere.
+
 Data in `chrome.storage.sync` is synchronised by your browser across devices
 where you are signed in to the same browser profile. This synchronisation is
 performed by the browser, not by this extension, and is subject to your browser

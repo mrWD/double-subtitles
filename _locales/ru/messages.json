@@ -94,5 +94,14 @@
    },
    "subtitlesNotFound": {
       "message": "Субтитры не найдены. Включите субтитры в плеере. Если они включены, а сообщение остаётся, возможно, сайт изменился: попробуйте позже или сообщите о проблеме."
+   },
+   "ratingPromptText": {
+      "message": "Нравится Double Subtitles?"
+   },
+   "ratingPromptAction": {
+      "message": "Оценить"
+   },
+   "ratingPromptDismiss": {
+      "message": "Не сейчас"
    }
 }

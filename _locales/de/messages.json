@@ -91,5 +91,14 @@
    },
    "saveFailed": {
       "message": "Speichern fehlgeschlagen — Speicher voll"
+   },
+   "ratingPromptText": {
+      "message": "Gefällt dir Double Subtitles?"
+   },
+   "ratingPromptAction": {
+      "message": "Bewerten"
+   },
+   "ratingPromptDismiss": {
+      "message": "Nicht jetzt"
    }
 }

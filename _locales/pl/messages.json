@@ -91,5 +91,14 @@
    },
    "saveFailed": {
       "message": "Nie udało się zapisać — brak miejsca"
+   },
+   "ratingPromptText": {
+      "message": "Podoba Ci się Double Subtitles?"
+   },
+   "ratingPromptAction": {
+      "message": "Oceń"
+   },
+   "ratingPromptDismiss": {
+      "message": "Nie teraz"
    }
 }

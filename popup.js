@@ -32,6 +32,8 @@ window.addEventListener('DOMContentLoaded', async () => {
   setCheckbox(options);
   populateHtmlWithText();
   loadSavedCards();
+  setRatingPromptHost(() => document.querySelector('#ratingPromptSlot'));
+  initRatingPrompt();
 });
 
 languageSelect.addEventListener('change', (event) => {
@@ -344,4 +346,6 @@ function populateHtmlWithText() {
   document.querySelector('#savedTranslationsTitle').textContent = t('savedTranslations');
   document.querySelector('#searchCards').placeholder = t('searchTranslations');
   document.querySelector('#emptyCards').textContent = t('noSavedCards');
+  // Rebuild so its text follows a UI language change.
+  refreshRatingPrompt({ rebuild: true });
 }

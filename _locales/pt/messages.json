@@ -91,5 +91,14 @@
    },
    "saveFailed": {
       "message": "Não foi possível salvar — armazenamento cheio"
+   },
+   "ratingPromptText": {
+      "message": "Gostando do Double Subtitles?"
+   },
+   "ratingPromptAction": {
+      "message": "Avaliar"
+   },
+   "ratingPromptDismiss": {
+      "message": "Agora não"
    }
 }

@@ -11,3 +11,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node test/selectors.test.js
+      - run: node test/ratingPrompt.test.js
