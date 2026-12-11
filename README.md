@@ -81,7 +81,7 @@ Rough order, no dates:
 
 ## Fixing a site layout change without a release
 
-Each site's caption element class lives in [selectors.json](selectors.json). The extension downloads that file from `main` at browser start and once a day, validates it (a single plain CSS class name per platform, nothing else) and keeps the last good copy. If a platform renames its caption class, edit `selectors.json` through a PR; users get it within a day, no store release needed. If a site changes its markup structure rather than a class name, or YouTube/Twitch (handled in code), a release is still required. Tests: `node test/selectors.test.js`.
+Each site's caption element class lives in [selectors.json](selectors.json). The extension downloads that file from `main` at browser start and once a day, validates it (a single plain CSS class name per platform, nothing else) and keeps the last good copy. If a platform renames its caption class, edit `selectors.json` through a PR; users get it within a day, no store release needed. If a site changes its markup structure rather than a class name, or YouTube/Twitch (handled in code), a release is still required. Tests: `node test/selectors.test.js` and `node test/ratingPrompt.test.js`.
 
 ## Releasing
 

@@ -84,6 +84,10 @@ function createSidebarWithHistory() {
 
   history.appendChild(historySearch);
 
+  // Sits in the sticky search block: the list below scrolls to its end on every
+  // new line, so anything placed in the list itself would never be seen.
+  refreshRatingPrompt();
+
   const historyList = document.createElement('div');
   historyList.classList.add('historyList');
   history.appendChild(historyList);

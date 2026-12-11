@@ -91,5 +91,14 @@
    },
    "saveFailed": {
       "message": "保存できません — 保存容量がいっぱいです"
+   },
+   "ratingPromptText": {
+      "message": "Double Subtitles は気に入りましたか？"
+   },
+   "ratingPromptAction": {
+      "message": "評価する"
+   },
+   "ratingPromptDismiss": {
+      "message": "後で"
    }
 }

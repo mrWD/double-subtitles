@@ -91,5 +91,14 @@
    },
    "saveFailed": {
       "message": "Salvataggio non riuscito — memoria piena"
+   },
+   "ratingPromptText": {
+      "message": "Ti piace Double Subtitles?"
+   },
+   "ratingPromptAction": {
+      "message": "Valuta"
+   },
+   "ratingPromptDismiss": {
+      "message": "Non ora"
    }
 }

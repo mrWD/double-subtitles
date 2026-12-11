@@ -91,5 +91,14 @@
    },
    "saveFailed": {
       "message": "无法保存 — 存储空间已满"
+   },
+   "ratingPromptText": {
+      "message": "喜欢 Double Subtitles 吗？"
+   },
+   "ratingPromptAction": {
+      "message": "去评分"
+   },
+   "ratingPromptDismiss": {
+      "message": "以后再说"
    }
 }

@@ -49,6 +49,9 @@ async function initContent() {
   startMonitoringForElements(0);
   syncPageUiState();
   startPageContextWatcher();
+
+  setRatingPromptHost(() => document.querySelector('.double-subtitles-sidebar .historySearch'));
+  initRatingPrompt();
 }
 
 initContent();
@@ -87,6 +90,7 @@ chrome.runtime.onMessage.addListener((req, sender) => {
 
     latestAppliedTranslationRequestId = Math.max(latestAppliedTranslationRequestId, requestId);
     fillSubtitles(req.payload, { isStale });
+    recordRatingUsage();
   }
 
   if (req.message === 'translatedList') {

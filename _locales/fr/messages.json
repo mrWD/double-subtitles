@@ -91,5 +91,14 @@
    },
    "saveFailed": {
       "message": "Échec de l'enregistrement — stockage plein"
+   },
+   "ratingPromptText": {
+      "message": "Vous aimez Double Subtitles ?"
+   },
+   "ratingPromptAction": {
+      "message": "Noter"
+   },
+   "ratingPromptDismiss": {
+      "message": "Pas maintenant"
    }
 }

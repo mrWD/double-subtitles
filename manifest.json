@@ -66,6 +66,7 @@
       "js": [
         "src/i18n.js",
         "src/settings.js",
+        "src/ratingPrompt.js",
         "src/utils.js",
         "src/selectorsValidator.js",
         "src/selectors.js",

@@ -91,5 +91,14 @@
    },
    "saveFailed": {
       "message": "Не вдалося зберегти — сховище заповнене"
+   },
+   "ratingPromptText": {
+      "message": "Подобається Double Subtitles?"
+   },
+   "ratingPromptAction": {
+      "message": "Оцінити"
+   },
+   "ratingPromptDismiss": {
+      "message": "Не зараз"
    }
 }

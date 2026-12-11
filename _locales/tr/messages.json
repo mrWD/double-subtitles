@@ -91,5 +91,14 @@
    },
    "saveFailed": {
       "message": "Kaydedilemedi — depolama dolu"
+   },
+   "ratingPromptText": {
+      "message": "Double Subtitles'ı beğendiniz mi?"
+   },
+   "ratingPromptAction": {
+      "message": "Puan ver"
+   },
+   "ratingPromptDismiss": {
+      "message": "Şimdi değil"
    }
 }
